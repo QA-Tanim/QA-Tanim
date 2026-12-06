@@ -2,7 +2,7 @@
 
 ### Software Quality Assurance Engineer | Manual & Automation Testing
 
-I'm an SQA Engineer at **AKIJ iBOS Limited**, passionate about building reliable, scalable, and high-quality software through thoughtful testing and continuous improvement.
+I'm an SQA Engineer at **Nagorik Technologies Ltd**, passionate about building reliable, scalable, and high-quality software through thoughtful testing and continuous improvement.
 
 I work across different testing areas, including **Manual Testing, UI Automation, API Testing, and Performance Testing**. I enjoy exploring complex workflows, identifying hidden defects, improving test coverage, and making software more reliable.
 
