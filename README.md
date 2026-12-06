@@ -12,7 +12,7 @@ I believe quality is not just about finding bugs — it's about preventing them 
 
 ## 👨‍💻 About Me
 
-- 💼 Working as an **SQA Engineer at AKIJ iBOS Limited**
+- 💼 Working as an **SQA Engineer at Nagorik Technologies Ltd.**
 - 🧪 Experienced in Manual Testing and Test Automation
 - 🤖 Building and maintaining automation with Playwright and Selenium
 - 🔌 Performing API testing using Postman and Newman
